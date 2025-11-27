@@ -1,0 +1,8 @@
+{
+  "name": "hbi-calendar-promise",
+  "description": "Hindustan Bible Institute Calendar with Promise tracking and verse of the day",
+  "region": ["us", "eu"],
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "public": true
+}
